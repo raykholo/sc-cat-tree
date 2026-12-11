@@ -1,6 +1,6 @@
 # Cat Tree
 
-A cat tree: a square base, a sisal post, a chamfered cube with a doorway, and a perch on top. Every face of the cube carries its view name (FRONT, BACK, LEFT, RIGHT, TOP, BOTTOM), so it works as a view navigator: click a face and SolidCraft looks straight at it.
+A cat tree: a square base, a sisal post, a chamfered cube with a doorway, and a perch on top. Every face of the cube carries its view name in large dark letters (FRONT, BACK, LEFT, RIGHT, TOP, BOTTOM), so it works as a view navigator: click a face and SolidCraft looks straight at it.
 
 ![Cat Tree](docs/iso.png)
 
